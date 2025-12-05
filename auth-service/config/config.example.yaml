@@ -1,0 +1,14 @@
+app:
+  name: 
+  version: 
+  stage: // dev, prod
+
+server:
+  host: 
+  port: 
+
+rabbitmq:
+  url: 
+
+jwt:
+  secret_key:
