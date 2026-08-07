@@ -1,14 +1,14 @@
 app:
-  name: 
-  version: 
-  stage: // dev, prod
+  name: auth-service
+  version: 1.0.0
+  stage: dev # dev, prod
 
 server:
-  host: 
-  port: 
+  host: 0.0.0.0
+  port: 8880
 
 rabbitmq:
-  url: 
+  url: "amqp://guest:guest@rabbitmq:5672/"
 
 jwt:
-  secret_key:
+  secret_key: 123
