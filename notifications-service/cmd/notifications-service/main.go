@@ -16,7 +16,7 @@ func processNotification(email string) error {
 }
 
 func main() {
-	cfg := config.MustLoad("../../config/config.yaml")
+	cfg := config.MustLoad("./config/config.yaml")
 
 	logger := logger.SetupLogger(cfg)
 	slog.SetDefault(logger)
@@ -70,7 +70,7 @@ func main() {
 
 			if err := processNotification(string(msg.Body)); err != nil {
 				slog.Error("notifications_service: failed to process message", "error", err, "body", string(msg.Body))
-				msg.Nack(false, true) 
+				msg.Nack(false, true)
 				continue
 			}
 

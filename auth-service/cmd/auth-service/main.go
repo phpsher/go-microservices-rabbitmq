@@ -19,7 +19,7 @@ import (
 )
 
 func main() {
-	cfg := config.MustLoad("../../config/config.yaml")
+	cfg := config.MustLoad("./config/config.yaml")
 
 	logger := logger.SetupLogger(cfg)
 	slog.SetDefault(logger)
