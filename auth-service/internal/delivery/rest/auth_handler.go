@@ -26,8 +26,6 @@ func (a *AuthHandler) Register(ctx echo.Context) error {
 		})
 	}
 
-	slog.Info("register: request received", "email", req.Email)
-
 	registerResponse, err := a.AuthService.RegisterUser(&model.User{
 		Email:    req.Email,
 		Password: req.Password,
@@ -54,8 +52,6 @@ func (a *AuthHandler) Login(ctx echo.Context) error {
 			"error": "Invalid request payload: " + err.Error(),
 		})
 	}
-
-	slog.Info("login: request received", "email", req.Email)
 
 	loginResponse, err := a.AuthService.LoginUser(&model.User{
 		Email:    req.Email,
